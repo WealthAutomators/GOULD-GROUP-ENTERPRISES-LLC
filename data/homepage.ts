@@ -182,7 +182,7 @@ export const features: Feature[] = [
     id: "4",
     icon: "headphones",
     title: "Customer Support",
-    description: "Our Houston-based team is available Mon–Fri to help with orders.",
+    description: "Our team is available Mon–Fri to help with orders.",
   },
   {
     id: "5",

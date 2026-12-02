@@ -31,7 +31,7 @@ export default function AboutPage() {
               family essentials. We curate products that make daily life work better.
             </p>
             <p className="mt-4">
-              Based in Houston, Texas, we partner with reliable suppliers to offer competitive prices
+              We partner with reliable suppliers to offer competitive prices
               without compromising on quality. Every product in our catalog is selected with care, and
               our team is dedicated to making your shopping experience smooth from browsing to checkout.
             </p>

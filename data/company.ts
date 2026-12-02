@@ -5,14 +5,6 @@ export const company = {
   description:
     "GOULD GROUP ENTERPRISES LLC is a bold American marketplace for practical home essentials, everyday tech, kitchen upgrades, outdoor gear, and family favorites — selected for value, quality, and the way you live.",
   email: "gouldgroupenterprisesllc@gmail.com",
-  address: {
-    street: "17350 STATE HWY 249",
-    suite: "STE 220",
-    city: "HOUSTON",
-    state: "TX",
-    zip: "77064",
-    country: "United States",
-  },
   social: {
     instagram: "https://instagram.com/gouldgroupenterprises",
     facebook: "https://facebook.com/gouldgroupenterprises",

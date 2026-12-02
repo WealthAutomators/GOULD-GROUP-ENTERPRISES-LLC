@@ -7,10 +7,6 @@ import { Container } from "@/components/ui/container";
 import { Separator } from "@/components/ui/separator";
 
 export function Footer() {
-  const addressLine = company.address.suite
-    ? `${company.address.street}\n${company.address.suite}`
-    : company.address.street;
-
   return (
     <footer className="bg-dark text-white">
       <Container className="py-14">
@@ -90,11 +86,6 @@ export function Footer() {
             <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-white">Contact</h3>
             <ul className="space-y-2.5 text-sm text-white/65">
               <li className="font-semibold text-white">{company.name}</li>
-              <li className="whitespace-pre-line">
-                {addressLine}
-                {"\n"}
-                {company.address.city}, {company.address.state} {company.address.zip}
-              </li>
               <li>
                 <a href={`mailto:${company.email}`} className="transition-colors hover:text-accent">
                   {company.email}

@@ -44,14 +44,6 @@ const organizationJsonLd = {
   description: company.description,
   email: company.email,
   url: "https://gouldgroupenterprisesllc.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: `${company.address.street}, ${company.address.suite}`,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: company.address.country,
-  },
 };
 
 export default function RootLayout({
