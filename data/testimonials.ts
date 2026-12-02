@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Tanya R.",
     rating: 5,
     text: "Five stars for the Woven Decor Basket Trio. Great build quality, and features like the collapsible for off-season storage work exactly as promised.",
-    location: "Houston, TX",
+    location: "Denver, CO",
   },
   {
     id: "2",
@@ -69,6 +69,6 @@ export const testimonials: Testimonial[] = [
     name: "Omar F.",
     rating: 5,
     text: "I've had the RGB Dual Controller Charging Dock for about a month and use it during long gaming sessions. Highlights for me: magnetic drop-in contact charging and status ring: pulsing to solid. Exactly as described.",
-    location: "Houston, TX",
+    location: "Portland, OR",
   },
 ];
